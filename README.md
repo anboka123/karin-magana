@@ -17,5 +17,8 @@ Play, learn, and challenge your friends online.
 Can you score **5/5**?
 Share your score and challenge others!
 
+## 🌍 GitHub Pages
+👉 https://anboka123.github.io/karin-magana/
+
 ## 🌍 About
 This project promotes Hausa language, culture, and learning through fun games.
